@@ -1,0 +1,8 @@
+{
+  "texture_name": "atlas.terrain",
+  "texture_data": {
+    "adamantium_ore": {
+      "textures": "textures/blocks/diamond_ore"
+    }
+  }
+}

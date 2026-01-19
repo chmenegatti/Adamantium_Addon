@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "adamantium:raw_adamantium",
+      "menu_category": {
+        "category": "items"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "raw_adamantium"
+      },
+      "minecraft:max_stack_size": 64
+    }
+  }
+}

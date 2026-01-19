@@ -1,0 +1,17 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Adamantium RP",
+    "description": "Adamantium textures and names",
+    "uuid": "3b521f05-2579-471c-988b-41f7d19b9823",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "resources",
+      "uuid": "aa0c2386-d1a2-48d5-a779-f51e0539cb96",
+      "version": [1, 0, 0]
+    }
+  ]
+}

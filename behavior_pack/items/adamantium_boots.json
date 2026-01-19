@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "adamantium:adamantium_boots",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.boots"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "adamantium_boots"
+      },
+      "minecraft:durability": {
+        "max_durability": 481
+      },
+      "minecraft:armor": {
+        "protection": 3
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.feet"
+      }
+    }
+  }
+}

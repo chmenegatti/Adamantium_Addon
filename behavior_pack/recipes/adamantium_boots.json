@@ -1,0 +1,17 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "adamantium:adamantium_boots"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "A A",
+      "A A"
+    ],
+    "key": {
+      "A": { "item": "adamantium:adamantium_ingot" }
+    },
+    "result": { "item": "adamantium:adamantium_boots" }
+  }
+}

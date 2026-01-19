@@ -1,0 +1,23 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Adamantium BP",
+    "description": "Adamantium content and worldgen",
+    "uuid": "d0be09aa-2b4e-4cc3-b442-5a3984e1e614",
+    "version": [1, 0, 0],
+    "min_engine_version": [1, 21, 0]
+  },
+  "modules": [
+    {
+      "type": "data",
+      "uuid": "cb0a50c2-7863-444f-92a7-33f03356612e",
+      "version": [1, 0, 0]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "3b521f05-2579-471c-988b-41f7d19b9823",
+      "version": [1, 0, 0]
+    }
+  ]
+}

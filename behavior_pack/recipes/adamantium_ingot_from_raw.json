@@ -1,0 +1,14 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_furnace": {
+    "description": {
+      "identifier": "adamantium:adamantium_ingot_from_raw"
+    },
+    "tags": [
+      "furnace",
+      "blast_furnace"
+    ],
+    "input": "adamantium:raw_adamantium",
+    "output": "adamantium:adamantium_ingot"
+  }
+}

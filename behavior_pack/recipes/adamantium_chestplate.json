@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "adamantium:adamantium_chestplate"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [
+      "A A",
+      "AAA",
+      "AAA"
+    ],
+    "key": {
+      "A": { "item": "adamantium:adamantium_ingot" }
+    },
+    "result": { "item": "adamantium:adamantium_chestplate" }
+  }
+}

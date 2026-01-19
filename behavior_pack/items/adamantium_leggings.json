@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "adamantium:adamantium_leggings",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.leggings"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "adamantium_leggings"
+      },
+      "minecraft:durability": {
+        "max_durability": 555
+      },
+      "minecraft:armor": {
+        "protection": 6
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.legs"
+      }
+    }
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "adamantium:adamantium_axe",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.axe"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "adamantium_axe"
+      },
+      "minecraft:hand_equipped": true,
+      "minecraft:durability": {
+        "max_durability": 2031
+      },
+      "minecraft:weapon": {
+        "damage": 10
+      },
+      "minecraft:digger": {
+        "use_efficiency": true,
+        "destroy_speeds": [
+          { "block": "minecraft:log", "speed": 10 },
+          { "block": "minecraft:planks", "speed": 10 }
+        ]
+      }
+    }
+  }
+}

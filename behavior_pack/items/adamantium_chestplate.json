@@ -1,0 +1,26 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:item": {
+    "description": {
+      "identifier": "adamantium:adamantium_chestplate",
+      "menu_category": {
+        "category": "equipment",
+        "group": "itemGroup.name.chestplate"
+      }
+    },
+    "components": {
+      "minecraft:icon": {
+        "texture": "adamantium_chestplate"
+      },
+      "minecraft:durability": {
+        "max_durability": 592
+      },
+      "minecraft:armor": {
+        "protection": 8
+      },
+      "minecraft:wearable": {
+        "slot": "slot.armor.chest"
+      }
+    }
+  }
+}

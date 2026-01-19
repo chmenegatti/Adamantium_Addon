@@ -1,0 +1,18 @@
+{
+  "format_version": "1.21.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "adamantium:adamantium_ore_feature"
+    },
+    "count": 10,
+    "replace_rules": [
+      {
+        "places_block": "adamantium:adamantium_ore",
+        "may_replace": [
+          "minecraft:stone",
+          "minecraft:deepslate"
+        ]
+      }
+    ]
+  }
+}
